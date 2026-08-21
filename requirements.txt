@@ -1,0 +1,5 @@
+streamlit
+ultralytics
+OpenCV
+numpy
+pillow
