@@ -96,10 +96,8 @@ The application displays:
 ### Clone the Repository
 
 ```bash
-git clone https://github.com/your-username/Object-Detection-Traffic-Monitoring.git
-cd Object-Detection-Traffic-Monitoring
+https://github.com/manshi54/Object-Detection-for-Traffic-Monitoring-
 ```
-
 ### Install Dependencies
 
 ```bash
@@ -114,7 +112,7 @@ streamlit run main.py
 
 ## 👩‍💻 Author
 
-**Manshi Chaudhary**
+**Manshi**
 
 BCA Student | AI/ML Enthusiast
 
